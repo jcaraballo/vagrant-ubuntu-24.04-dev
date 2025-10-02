@@ -124,3 +124,6 @@ ${BOOT}/780-as-root-install-nix-multi-user-with-flakes.bash
 #heading 'Installing Chinese Hong Kong Cantonese Jyutping input support'
 #${BOOT}/810-as-root-install-chinese-hongkong-jyutping-input.bash
 
+heading 'Installing tailscale'
+${BOOT}/910-as-root-install-tailscale.bash
+
